@@ -297,6 +297,27 @@
 </div></footer>
 
 <script>
+// ?firma=Shop+Name turns this into a preview made for that shop, shown on a phone in person.
+// The preview banner always stays, so it never passes for the shop's real site.
+(() => {
+  const raw = new URLSearchParams(location.search).get('firma');
+  if (!raw) return;
+  const name = raw.replace(/[<>]/g, '').trim().slice(0, 40);
+  if (!name) return;
+  const m = document.createElement('meta'); m.name = 'robots'; m.content = 'noindex'; document.head.appendChild(m);
+  document.title = name + ' — Site önizlemesi | Erfan Boostan';
+  const parts = name.split(/\s+/), mark = document.querySelector('.mark');
+  if (mark) { mark.textContent = parts[0] + ' '; if (parts.length > 1) { const i = document.createElement('i'); i.textContent = parts.slice(1).join(' '); mark.appendChild(i); } }
+  const bar = document.createElement('div');
+  bar.style.cssText = 'background:#111;color:#fff;text-align:center;font:600 13px/1.4 system-ui,sans-serif;padding:7px 12px';
+  bar.textContent = 'ÖNİZLEME — ' + name + ' için hazırlanmış örnek site. Araçlar ve fiyatlar örnektir.';
+  document.body.prepend(bar);
+  const foot = document.querySelector('footer .wrap p');
+  if (foot) { foot.textContent = ''; const b = document.createElement('b'); b.textContent = name;
+    foot.append('Bu sayfa ', b, ' için hazırlanmış bir önizlemedir; işletmenin gerçek sitesi değildir. Hazırlayan: Erfan Boostan (er369ai.github.io).'); }
+})();
+</script>
+<script>
 const $ = s => document.querySelector(s);
 const tl  = n => Number(n).toLocaleString("tr-TR");
 const gbp = n => "£" + Number(n).toLocaleString("tr-TR");

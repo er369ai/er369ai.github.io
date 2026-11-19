@@ -198,9 +198,25 @@
   <span data-lang="tr" class="on">Bu sayfa bir <b>demo</b>dur — örnek ilanlarla hazırlanmıştır.</span>
   <span data-lang="en">This page is a <b>demo</b>, built with sample listings.</span><br>
   <span data-lang="tr" class="on">Yapan:</span><span data-lang="en">Built by</span>
-  <a href="https://er369ai.github.io">Erfan Boostan</a> · Girne, KKTC
+  <a href="https://er369ai.github.io">Erfan Boostan</a> · Lefkoşa, KKTC
 </footer>
 
+<script>
+// ?firma=Office+Name turns this into a preview made for that office, shown in person.
+(() => {
+  const raw = new URLSearchParams(location.search).get('firma');
+  if (!raw) return;
+  const name = raw.replace(/[<>]/g, '').trim().slice(0, 40);
+  if (!name) return;
+  const m = document.createElement('meta'); m.name = 'robots'; m.content = 'noindex'; document.head.appendChild(m);
+  document.title = name + ' — Site önizlemesi / Site preview | Erfan Boostan';
+  const parts = name.split(/\s+/), logo = document.querySelector('.logo');
+  if (logo) { logo.textContent = parts[0].toLocaleUpperCase('tr') + ' '; if (parts.length > 1) { const b = document.createElement('b'); b.textContent = parts.slice(1).join(' ').toLocaleUpperCase('tr'); logo.appendChild(b); } }
+  const tr = document.querySelector('.demo-bar [data-lang="tr"]'), en = document.querySelector('.demo-bar [data-lang="en"]');
+  if (tr) tr.textContent = 'ÖNİZLEME — ' + name + ' için hazırlanmış örnek site. İlanlar örnektir.';
+  if (en) en.textContent = 'PREVIEW — sample site made for ' + name + '. Listings are examples.';
+})();
+</script>
 <script>
 // Invented listings. Nothing scraped from a real agency's portfolio.
 const P = [

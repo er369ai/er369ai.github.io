@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>İşletmeniz için web sitesi, aylık | Erfan Boostan</title>
+<meta name="description" content="Küçük işletmeler için aylık web sitesi aboneliği: kurulum ücreti yok, bir haftada yayında, her ay güncel. Lefkoşa, KKTC.">
+<meta name="theme-color" content="#141a21">
+<!--
+  Offer page shown on a phone after the demo, in person. Turkish first, English toggle.
+  Prices are Erfan's to set: see plans/Website_Subscription_Kit.md before publishing.
+-->
+<style>
+  :root{--ink:#141a21;--muted:#5b6672;--line:#e3e7eb;--bg:#f6f7f8;--card:#fff;--accent:#1f8f7e;--accent-soft:#e3f4f1;--head:#141a21;--head-ink:#fff;--mint:#7fd1c1}
+  @media (prefers-color-scheme:dark){:root{--ink:#e8edf1;--muted:#a3adb7;--line:#2a333d;--bg:#0f1418;--card:#171e25;--accent:#7fd1c1;--accent-soft:#16302c;--head:#0b0f13}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  .wrap{max-width:760px;margin:0 auto;padding:0 16px}
+  header{background:var(--head);color:var(--head-ink);padding:28px 0 32px}
+  .top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px}
+  .who{font-weight:700;letter-spacing:-.01em}.who span{color:var(--mint)}
+  .lang{background:transparent;border:1px solid #3a4652;color:#fff;border-radius:999px;padding:5px 12px;font:600 13px system-ui;cursor:pointer}
+  h1{font-size:clamp(26px,6vw,38px);line-height:1.15;margin:0 0 12px;letter-spacing:-.02em}
+  .lead{color:#c9d2da;margin:0;max-width:34em}
+  .pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+  .pill{background:#1f2a34;color:#dfe7ee;border-radius:999px;padding:5px 12px;font-size:14px}
+  section{padding:28px 0}
+  h2{font-size:21px;margin:0 0 14px;letter-spacing:-.01em}
+  .plans{display:grid;gap:14px}
+  @media (min-width:700px){.plans{grid-template-columns:repeat(3,1fr)}}
+  .plan{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column}
+  .plan.hl{border:2px solid var(--accent)}
+  .tag{display:inline-block;background:var(--accent-soft);color:var(--accent);font:700 12px system-ui;border-radius:6px;padding:2px 8px;margin-bottom:8px;align-self:flex-start}
+  .plan h3{margin:0 0 4px;font-size:18px}
+  .price{font-size:30px;font-weight:800;letter-spacing:-.02em;margin:6px 0 2px}.price small{font-size:15px;font-weight:600;color:var(--muted)}
+  .plan ul{padding-left:18px;margin:10px 0 0;color:var(--muted);font-size:15px}.plan li{margin:4px 0}
+  .once{margin-top:14px;background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:14px 16px;font-size:15px;color:var(--muted)}
+  .steps{counter-reset:s;display:grid;gap:10px;padding:0;margin:0;list-style:none}
+  .steps li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px 12px 48px;position:relative}
+  .steps li::before{counter-increment:s;content:counter(s);position:absolute;left:14px;top:12px;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;font:700 13px/24px system-ui;text-align:center}
+  @media (prefers-color-scheme:dark){.steps li::before{color:#0b0f13}}
+  .demos{display:grid;gap:10px}@media (min-width:600px){.demos{grid-template-columns:1fr 1fr}}
+  .demo{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--ink);text-decoration:none}
+  .demo b{display:block}.demo span{color:var(--muted);font-size:14px}
+  .faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px}
+  .faq summary{font-weight:600;cursor:pointer}.faq p{margin:8px 0 0;color:var(--muted)}
+  .cta{background:var(--head);color:#fff;border-radius:16px;padding:22px;text-align:center}
+  .btn{display:inline-block;background:var(--mint);color:#0b0f13;font-weight:700;text-decoration:none;border-radius:999px;padding:12px 22px;margin:8px 4px 0}
+  .btn.ghost{background:transparent;color:#fff;border:1px solid #3a4652}
+  footer{color:var(--muted);font-size:13px;padding:22px 0 40px}
+  a{color:var(--accent)}
+  html:not([lang="en"]) [data-lang="en"]{display:none !important}
+  html[lang="en"] [data-lang="tr"]{display:none !important}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="top">
+    <div class="who">Erfan <span>Boostan</span></div>
+    <button class="lang" id="lang" type="button">English</button>
+  </div>
+  <h1><span data-lang="tr">İşletmeniz için web sitesi. Kurulum ücreti yok, aylık öde.</span><span data-lang="en">A website for your business. No setup fee, pay monthly.</span></h1>
+  <p class="lead"><span data-lang="tr">Siteniz bir hafta içinde yayında. Fiyat, fotoğraf ve ilan değişikliklerini ben yapıyorum; siz işinize bakın.</span><span data-lang="en">Your site is live within a week. I handle price, photo and listing changes, so you can run your business.</span></p>
+  <div class="pills">
+    <span class="pill" data-lang="tr">Telefonda düzgün</span><span class="pill" data-lang="en">Works on phones</span>
+    <span class="pill" data-lang="tr">Türkçe + İngilizce</span><span class="pill" data-lang="en">Turkish + English</span>
+    <span class="pill" data-lang="tr">Google Haritalar dahil</span><span class="pill" data-lang="en">Google Maps included</span>
+  </div>
+</div></header>
+
+<main class="wrap">
+<section>
+  <h2><span data-lang="tr">Paketler</span><span data-lang="en">Plans</span></h2>
+  <div class="plans">
+    <div class="plan">
+      <h3><span data-lang="tr">Site</span><span data-lang="en">Website</span></h3>
+      <div class="price">$25<small data-lang="tr"> / ay</small><small data-lang="en"> / month</small></div>
+      <ul data-lang="tr"><li>1–5 sayfa: ana sayfa, hizmetler, iletişim</li><li>Alan adı + hosting dahil</li><li>WhatsApp ve arama butonu, harita konumu</li><li>Google Haritalar işletme kaydı</li><li>Ayda 2 değişiklik (fiyat, foto, metin)</li></ul>
+      <ul data-lang="en"><li>1–5 pages: home, services, contact</li><li>Domain + hosting included</li><li>WhatsApp and call buttons, map location</li><li>Google Maps business profile</li><li>2 changes a month (prices, photos, text)</li></ul>
+    </div>
+    <div class="plan hl">
+      <span class="tag" data-lang="tr">Galeri ve emlak için</span><span class="tag" data-lang="en">For car and property sellers</span>
+      <h3><span data-lang="tr">Site + İlan paneli</span><span data-lang="en">Website + Listings panel</span></h3>
+      <div class="price">$35<small data-lang="tr"> / ay</small><small data-lang="en"> / month</small></div>
+      <ul data-lang="tr"><li>"Site" paketindeki her şey</li><li>Araç / ilan vitrini, filtreleme</li><li>Kendi panelinizden ekle, "Satıldı" ile kaldır</li><li>Sınırsız ilan</li></ul>
+      <ul data-lang="en"><li>Everything in "Website"</li><li>Car / listing showcase with filters</li><li>Add listings yourself, remove with "Sold"</li><li>Unlimited listings</li></ul>
+    </div>
+    <div class="plan">
+      <h3><span data-lang="tr">Site + Yapay zeka asistanı</span><span data-lang="en">Website + AI assistant</span></h3>
+      <div class="price">$50<small data-lang="tr"> / ay</small><small data-lang="en"> / month</small></div>
+      <ul data-lang="tr"><li>"İlan paneli" paketindeki her şey</li><li>Sitenizde müşteri sorularını 7/24 yanıtlayan sohbet asistanı</li><li>Türkçe, İngilizce, Rusça, Farsça</li><li>İlgilenen müşterinin adını ve numarasını size iletir</li></ul>
+      <ul data-lang="en"><li>Everything in "Listings panel"</li><li>Chat assistant answering customers on your site 24/7</li><li>Turkish, English, Russian, Persian</li><li>Sends you the name and number of interested customers</li></ul>
+    </div>
+  </div>
+  <div class="once"><span data-lang="tr"><b>Tek seferlik tercih ederseniz:</b> 200 USD, ilk yıl alan adı ve hosting dahil. Sonraki yıllar yalnızca hosting.</span><span data-lang="en"><b>Prefer to pay once?</b> 200 USD, first year of domain and hosting included. After that, hosting only.</span></div>
+</section>
+
+<section>
+  <h2><span data-lang="tr">Nasıl işliyor</span><span data-lang="en">How it works</span></h2>
+  <ol class="steps">
+    <li><span data-lang="tr">Logonuzu, fotoğraflarınızı ve bilgilerinizi WhatsApp'tan gönderirsiniz.</span><span data-lang="en">You send your logo, photos and details on WhatsApp.</span></li>
+    <li><span data-lang="tr">Bir hafta içinde siteyi kurup size gösteririm. Beğenmediğiniz yeri düzeltirim.</span><span data-lang="en">Within a week I build the site and show you. I fix anything you don't like.</span></li>
+    <li><span data-lang="tr">İlk ayın ücretini ödersiniz, site yayına girer.</span><span data-lang="en">You pay the first month and the site goes live.</span></li>
+    <li><span data-lang="tr">Her ay değişiklikleri WhatsApp'tan yazarsınız, ben yaparım.</span><span data-lang="en">Each month you message the changes, and I make them.</span></li>
+  </ol>
+</section>
+
+<section>
+  <h2><span data-lang="tr">Örnekleri telefonunuzda deneyin</span><span data-lang="en">Try the examples on your phone</span></h2>
+  <div class="demos">
+    <a class="demo" href="../galeri/"><b data-lang="tr">Oto galeri örneği</b><b data-lang="en">Car gallery example</b><span data-lang="tr">Filtrele, aracı aç, "Satıldı" ile kaldır.</span><span data-lang="en">Filter, open a car, remove it with "Sold".</span></a>
+    <a class="demo" href="../emlak/"><b data-lang="tr">Emlak ofisi örneği</b><b data-lang="en">Estate agency example</b><span data-lang="tr">Türkçe / İngilizce ilan vitrini.</span><span data-lang="en">Turkish / English listings showcase.</span></a>
+  </div>
+</section>
+
+<section class="faq">
+  <h2><span data-lang="tr">Sık sorulanlar</span><span data-lang="en">Questions</span></h2>
+  <details><summary><span data-lang="tr">Ne kadar süre ödemem gerekiyor?</span><span data-lang="en">How long do I have to pay for?</span></summary>
+    <p data-lang="tr">En az 6 ay. Sonra istediğiniz ay bırakabilirsiniz. Bırakırsanız alan adını size devrederim.</p>
+    <p data-lang="en">At least 6 months. After that you can stop any month. If you stop, I transfer the domain to you.</p></details>
+  <details><summary><span data-lang="tr">Nasıl ödüyorum?</span><span data-lang="en">How do I pay?</span></summary>
+    <p data-lang="tr">Nakit veya banka havalesi, TL ya da USD. Her ay başında.</p>
+    <p data-lang="en">Cash or bank transfer, in TL or USD, at the start of each month.</p></details>
+  <details><summary><span data-lang="tr">Zaten Facebook / Instagram sayfam var.</span><span data-lang="en">I already have a Facebook / Instagram page.</span></summary>
+    <p data-lang="tr">Sosyal medya kalsın. Site, Google'da arayan müşterinin sizi bulduğu ve tüm ilanlarınızı tek yerde gördüğü yer. Sayfalarınıza da bağlarım.</p>
+    <p data-lang="en">Keep your social pages. The site is where customers searching on Google find you and see everything in one place. I link it to your pages too.</p></details>
+  <details><summary><span data-lang="tr">Türkçe konuşabiliyor musunuz?</span><span data-lang="en">Do you speak Turkish?</span></summary>
+    <p data-lang="tr">Türkçem çok iyi değil ama işimi iyi yaparım. İngilizce veya WhatsApp'tan yazışarak rahatça ilerliyoruz.</p>
+    <p data-lang="en">My Turkish isn't great, but my work is. We work easily in English or in writing on WhatsApp.</p></details>
+</section>
+
+<section>
+  <div class="cta">
+    <div style="font-weight:700;font-size:19px"><span data-lang="tr">Sitenizi bir haftada açalım.</span><span data-lang="en">Let's get your site live in a week.</span></div>
+    <a class="btn" href="https://wa.me/905391384576">WhatsApp: +90 539 138 45 76</a>
+    <a class="btn ghost" href="mailto:erfan.boostan@gmail.com">E-posta</a>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <span data-lang="tr">Erfan Boostan · Lefkoşa, KKTC · KibRide uygulamasının (App Store, Google Play) geliştirme lideri. Diğer işler: <a href="../">er369ai.github.io</a></span>
+  <span data-lang="en">Erfan Boostan · Lefkoşa, North Cyprus · Lead Developer of the KibRide app (App Store, Google Play). More work: <a href="../">er369ai.github.io</a></span>
+</div></footer>
+
+<script>
+(() => {
+  const b = document.getElementById('lang');
+  const set = l => { document.documentElement.lang = l; b.textContent = l === 'tr' ? 'English' : 'Türkçe'; };
+  b.addEventListener('click', () => set(document.documentElement.lang === 'tr' ? 'en' : 'tr'));
+  if (new URLSearchParams(location.search).get('lang') === 'en') set('en');
+})();
+</script>
+</body>
+</html>
