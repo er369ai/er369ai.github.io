@@ -73,16 +73,20 @@
      mobile rules above are untouched. */
   @media print {
     .sheet   { min-height: 294mm; }
-    .item    { margin-bottom: 1.1mm; }
-    .item ul { margin-top: .4mm; margin-left: 4mm; }
-    .item li { margin-bottom: .2mm; }
-    main h2  { margin: 1.8mm 0 1.1mm; font-size: 9pt; }
-    main     { padding: 6.5mm 8mm; }
-    body     { line-height: 1.22; font-size: 8.7pt; }
-    .item p, .item li { font-size: 8.6pt; margin-top: .5mm; }
-    .summary { font-size: 8.9pt; margin-bottom: 2.4mm; line-height: 1.36; }
-    .sk      { font-size: 8.6pt; gap: .9mm 2.4mm; grid-template-columns: 21mm 1fr; }
-    .ttl     { font-size: 9.7pt; }
+    aside    { padding: 8mm 6.5mm; }
+    aside img { margin-bottom: 5mm; }
+    aside h2 { margin: 4.5mm 0 2mm; }
+    aside .k { margin-top: 1.8mm; }
+    .item    { margin-bottom: .9mm; }
+    .item ul { margin-top: .3mm; margin-left: 4mm; }
+    .item li { margin-bottom: .15mm; }
+    main h2  { margin: 1.5mm 0 .9mm; font-size: 8.8pt; }
+    main     { padding: 5.5mm 8mm; }
+    body     { line-height: 1.18; font-size: 8.4pt; }
+    .item p, .item li { font-size: 8.3pt; margin-top: .4mm; }
+    .summary { font-size: 8.6pt; margin-bottom: 2mm; line-height: 1.3; }
+    .sk      { font-size: 8.3pt; gap: .7mm 2.2mm; grid-template-columns: 20mm 1fr; }
+    .ttl     { font-size: 9.4pt; }
   }
 </style>
 
@@ -102,6 +106,7 @@
     <div class="k">GitHub</div><div class="v"><a href="https://github.com/er369ai">github.com/er369ai</a></div>
     <div class="k">LinkedIn</div><div class="v"><a href="https://www.linkedin.com/in/erfan-boostan-6a67191b8">linkedin.com/in/erfan-boostan-6a67191b8</a></div>
     <div class="k">Team Memory</div><div class="v"><a href="https://www.teammemory.online">teammemory.online</a></div>
+    <div class="k">Sysop OS</div><div class="v"><a href="https://github.com/er369ai/sysop-os">github.com/er369ai/sysop-os</a></div>
     <div class="k">KibRide</div><div class="v"><a href="https://kktc.kibride.com">kktc.kibride.com</a></div>
     <div class="k">Automech</div><div class="v"><a href="https://auto-mate-landing.vercel.app">auto-mate-landing.vercel.app</a></div>
     <div class="k">Vibe Quest</div><div class="v"><a href="https://vibequest-ten.vercel.app">vibequest-ten.vercel.app</a></div>
@@ -170,6 +175,17 @@
     </div>
 
     <h2>Products</h2>
+
+    <div class="item">
+      <div class="hd">
+        <div class="ttl">Sysop OS — <span>Open-source AI-native desktop OS (MIT)</span></div>
+      </div>
+      <p>Bootable x86_64 Linux ISO (UEFI/BIOS) and Electron desktop shell with a local daemon orchestrating Claude,
+         Gemini, OpenAI and local Ollama models. <a class="lnk" href="https://github.com/er369ai/sysop-os">github.com/er369ai/sysop-os</a></p>
+      <ul>
+        <li>TypeScript, Electron, SQLite WAL (FTS5 memory cortex), Linux <i>bubblewrap</i> sandboxing, AES-256-GCM vault, GitHub Actions CI &amp; agent eval harness.</li>
+      </ul>
+    </div>
 
     <div class="item">
       <div class="hd">

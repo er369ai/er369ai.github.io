@@ -55,7 +55,7 @@
       "isPartOf": { "@id": "https://er369ai.github.io/#website" },
       "mainEntity": { "@id": "https://er369ai.github.io/#person" },
       "hasPart": { "@id": "https://er369ai.github.io/#faq" },
-      "dateModified": "2026-10-19T12:00:00+03:00"
+      "dateModified": "2026-12-29T23:59:00+02:00"
     },
     {
       "@type": "Person",
@@ -84,7 +84,7 @@
       },
       "knowsAbout": [
         "Kotlin", "Kotlin Multiplatform", "React Native", "Expo", "React",
-        "Next.js", "TypeScript", "Firebase", "Firestore", "Supabase", "Tailwind CSS",
+        "Next.js", "TypeScript", "Electron", "SQLite", "Linux", "Firebase", "Firestore", "Supabase", "Tailwind CSS",
         "Mobile app development", "UI/UX design", "Python",
         "AI product engineering", "Generative AI", "LLM API integration", "Claude API", "Claude Code", "LLM tool use", "Prompt engineering", "Workflow automation", "AI-assisted development"
       ],
@@ -149,6 +149,15 @@
     },
     {
       "@type": "SoftwareSourceCode",
+      "name": "Sysop OS",
+      "description": "AI-native bootable Linux desktop OS (x86_64 UEFI/BIOS ISO and cross-platform Electron shell) with a hardened local daemon orchestrating Claude, Gemini, OpenAI and local Ollama models, a SQLite WAL memory cortex with FTS5 search, Linux bubblewrap sandboxing, and built-in desktop apps including a 3D CAD studio and AI terminal. Built by Erfan Boostan by directing AI coding tools; TypeScript, Electron, SQLite and Linux.",
+      "codeRepository": "https://github.com/er369ai/sysop-os",
+      "programmingLanguage": ["TypeScript", "Shell"],
+      "license": "https://opensource.org/licenses/MIT",
+      "creator": { "@id": "https://er369ai.github.io/#person" }
+    },
+    {
+      "@type": "SoftwareSourceCode",
       "name": "AI Customer Assistant",
       "description": "AI assistant that answers a small business's customers in Turkish, English, Russian and Persian from the business's own stock, saves leads through tool use and reminds the owner about uncalled leads. Car-gallery and estate-agency editions. Python and the Claude API; working prototype.",
       "codeRepository": "https://github.com/er369ai/ai-customer-assistant",
@@ -170,7 +179,7 @@
         {
           "@type": "Question",
           "name": "What has Erfan Boostan built?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Team Memory, his own AI product that reads a team's group chats, reminds people about decisions and promises, and follows up on plans until the work is done; he built it by directing AI coding tools, and it has been live since October 2026 (early stage). An AI Customer Assistant that answers a small business's customers in Turkish, English, Russian and Persian; a working prototype, built with Claude Code. KibRide, in Kotlin Multiplatform and Firebase, as Mobile Developer at RingosTechnology. And the Automech product site and the UI/UX of its consumer and mechanic apps, on contract." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Team Memory, his own AI product that reads a team's group chats, reminds people about decisions and promises, and follows up on plans until the work is done; he built it by directing AI coding tools, and it has been live since October 2026 (early stage). Sysop OS, an open-source AI-native bootable Linux desktop OS (and cross-platform Electron shell) with multi-AI orchestration across Claude, Gemini, OpenAI and local Ollama models, a SQLite WAL memory cortex, bubblewrap sandboxing, and built-in desktop apps; built by directing AI coding tools. An AI Customer Assistant that answers a small business's customers in Turkish, English, Russian and Persian; a working prototype, built with Claude Code. KibRide, in Kotlin Multiplatform and Firebase, as Mobile Developer at RingosTechnology. And the Automech product site and the UI/UX of its consumer and mechanic apps, on contract." }
         },
         {
           "@type": "Question",
@@ -410,6 +419,49 @@
       Next.js, Supabase ve Claude API, 401 otomatik test; yapay zekâ kodlama araçlarını yönlendirerek geliştirdim.
       Ekim 2026'da yayına alındı.</p>
       <div class="links"><a href="https://www.teammemory.online">teammemory.online →</a></div>
+    </article>
+
+    <article class="card">
+      <div class="ctop">
+        <h3 class="cname">Sysop OS</h3>
+        <div class="cmeta">
+          <span data-lang="en" class="on">Own product · Open source · Built with AI coding tools</span>
+          <span data-lang="tr" lang="tr">Kendi ürünüm · Açık kaynak · Yapay zekâ kodlama araçlarıyla geliştirildi</span>
+        </div>
+      </div>
+      <div class="badges">
+        <span class="badge live" data-lang="en">Open source (MIT)</span>
+        <span class="badge live" data-lang="tr" lang="tr">Açık kaynak (MIT)</span>
+        <span class="badge" data-lang="en">Bootable Linux ISO</span>
+        <span class="badge" data-lang="tr" lang="tr">Önyüklenebilir Linux ISO</span>
+        <span class="badge">TypeScript</span><span class="badge">Electron</span><span class="badge">SQLite WAL</span>
+        <span class="badge" data-lang="en">Multi-AI orchestration</span>
+        <span class="badge" data-lang="tr" lang="tr">Çoklu yapay zekâ orkestrasyonu</span>
+        <span class="badge">Linux · Wayland · bwrap</span>
+      </div>
+      <p data-lang="en">An AI-native desktop operating system that boots directly onto x86_64 PCs and laptops as a
+      bare-metal UEFI/BIOS Linux ISO (with optional no-USB Windows dual-boot), or runs inside Windows, Linux and macOS
+      as an Electron desktop shell. A hardened local loopback daemon (<i>sysopd</i>) orchestrates Claude, Gemini,
+      OpenAI and local Ollama/LM Studio models simultaneously with quota failover, cost optimization, remote GPU
+      offload, and approval-gated multi-agent squads. Includes a persistent SQLite WAL Memory Cortex with FTS5/BM25
+      search and workspace indexing, Linux <i>bubblewrap</i> namespace sandboxing, an AES-256-GCM encrypted API vault,
+      default-deny <i>nftables</i> firewall, and crash-safe <i>ext4</i> persistence. Ships with a full desktop
+      environment: window manager, holographic HUD, AI terminal, code studio, parametric 3D CAD studio, business
+      command board, offline voice (Piper + Whisper), and a Flatpak/AppImage app store, backed by GitHub Actions CI,
+      an AI agent eval harness, and automated cloud ISO builds. Built by directing AI coding tools; published December
+      2026.</p>
+      <p data-lang="tr" lang="tr">x86_64 bilgisayar ve dizüstülerde doğrudan UEFI/BIOS Linux ISO olarak açılabilen
+      (isteğe bağlı USB'siz Windows çift önyükleme destekli) ya da Windows, Linux ve macOS içinde Electron masaüstü
+      kabuğu olarak çalışabilen yapay zekâ odaklı bir masaüstü işletim sistemi. Yerel loopback servisi (<i>sysopd</i>);
+      Claude, Gemini, OpenAI ve yerel Ollama/LM Studio modellerini kota geçişi, maliyet optimizasyonu, uzak GPU
+      aktarımı ve onaylı çoklu ajan ekipleriyle aynı anda yönetiyor. FTS5/BM25 aramalı ve çalışma alanı indekslemeli
+      kalıcı SQLite WAL Hafıza Korteksi, Linux <i>bubblewrap</i> yalıtımı, AES-256-GCM şifreli API kasası, varsayılan
+      olarak tüm dış portları kapatan <i>nftables</i> güvenlik duvarı ve çökmeye dayanıklı <i>ext4</i> kalıcılığı
+      içeriyor. Pencere yöneticisi, holografik HUD, yapay zekâ terminali, kod stüdyosu, parametrik 3D CAD stüdyosu,
+      iş kontrol panosu, çevrimdışı ses (Piper + Whisper) ve Flatpak/AppImage uygulama mağazası ile birlikte geliyor;
+      GitHub Actions CI, ajan değerlendirme testleri ve otomatik bulut ISO derlemeleriyle destekleniyor. Yapay zekâ
+      kodlama araçlarını yönlendirerek geliştirdim; Aralık 2026'da yayınlandı.</p>
+      <div class="links"><a href="https://github.com/er369ai/sysop-os">github.com/er369ai/sysop-os →</a></div>
     </article>
 
     <article class="card">
@@ -666,13 +718,18 @@
       <h3><span data-lang="en" class="on">What has Erfan Boostan built?</span><span data-lang="tr" lang="tr">Neler geliştirdi?</span></h3>
       <p data-lang="en">Team Memory, his own AI product that reads a team's group chats, reminds people about
       decisions and promises, and follows up on plans until the work is done; he built it by directing AI coding tools, and it has been live since October 2026 (early
-      stage). An AI Customer Assistant that answers a small business's customers in Turkish, English, Russian and
-      Persian; a working prototype, built with Claude Code. KibRide, in Kotlin Multiplatform and Firebase, as Mobile
-      Developer at RingosTechnology. And the Automech product site and the UI/UX of its consumer and mechanic apps, on
-      contract.</p>
+      stage). Sysop OS, an open-source AI-native bootable Linux desktop OS (and cross-platform Electron shell) with
+      multi-AI orchestration across Claude, Gemini, OpenAI and local Ollama models, a SQLite WAL memory cortex,
+      bubblewrap sandboxing, and built-in desktop apps; built by directing AI coding tools. An AI Customer Assistant
+      that answers a small business's customers in Turkish, English, Russian and Persian; a working prototype, built
+      with Claude Code. KibRide, in Kotlin Multiplatform and Firebase, as Mobile Developer at RingosTechnology. And the
+      Automech product site and the UI/UX of its consumer and mechanic apps, on contract.</p>
       <p data-lang="tr" lang="tr">Ekiplerin grup sohbetlerini okuyup kararları ve verilen sözleri hatırlatan, planları iş bitene
       kadar takip eden kendi yapay zekâ ürünü Team Memory; yapay zekâ kodlama araçlarını yönlendirerek geliştirdi, Ekim 2026'dan beri yayında (erken
-      aşama). Küçük işletmelerin müşterilerine Türkçe, İngilizce, Rusça ve Farsça cevap veren Yapay Zekâ Müşteri
+      aşama). Claude, Gemini, OpenAI ve yerel Ollama modellerini bir arada yöneten, SQLite WAL hafıza korteksine,
+      bubblewrap yalıtımına ve yerleşik masaüstü uygulamalarına sahip açık kaynaklı yapay zekâ işletim sistemi Sysop OS
+      (önyüklenebilir Linux ISO ve çok platformlu Electron kabuğu); yapay zekâ kodlama araçlarını yönlendirerek
+      geliştirdi. Küçük işletmelerin müşterilerine Türkçe, İngilizce, Rusça ve Farsça cevap veren Yapay Zekâ Müşteri
       Asistanı; Claude Code ile geliştirilmiş, çalışan bir prototip. RingosTechnology'de mobil geliştirici olarak Kotlin
       Multiplatform ve Firebase ile KibRide. Ve sözleşmeli olarak Automech'in ürün sitesi ile tüketici ve tamirci
       uygulamalarının UI/UX tasarımı.</p>
@@ -736,7 +793,7 @@
   işler için müsaittir.</p>
   <!-- Keep in step with dateModified in the JSON-LD and <lastmod> in sitemap.xml. -->
   <p class="fine updated"><span data-lang="en" class="on">Last updated</span><span data-lang="tr" lang="tr">Son güncelleme</span>
-    <time datetime="2026-10-19"><span data-lang="en" class="on">19 October 2026</span><span data-lang="tr" lang="tr">19 Ekim 2026</span></time></p>
+    <time datetime="2026-12-29"><span data-lang="en" class="on">29 December 2026</span><span data-lang="tr" lang="tr">29 Aralık 2026</span></time></p>
 </div></footer>
 
 <script>
